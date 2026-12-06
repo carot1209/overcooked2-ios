@@ -1,0 +1,8 @@
+<linker>
+  <assembly fullname="Assembly-CSharp" preserve="all"/>
+  <assembly fullname="Assembly-CSharp-firstpass" preserve="all"/>
+  <assembly fullname="UnityEngine" preserve="nothing">
+    <type fullname="UnityEngine.Animator" preserve="all"/>
+    <type fullname="UnityEngine.StateMachineBehaviour" preserve="all"/>
+  </assembly>
+</linker>
