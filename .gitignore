@@ -1,0 +1,26 @@
+﻿# Unity generated folders
+unity/[Ll]ibrary/
+unity/[Tt]emp/
+unity/[Oo]bj/
+unity/[Bb]uild/
+unity/[Bb]uilds/
+unity/[Ll]ogs/
+unity/[Mm]emoryCaptures/
+unity/UserSettings/
+unity/*.csproj
+unity/*.sln
+unity/*.userprefs
+unity/*.pidb
+unity/*.booproj
+unity/*.svd
+unity/*.pdb
+unity/*.opendb
+unity/*.VC.db
+unity/.vs/
+
+# Do not commit huge raw game assets by accident (review before adding)
+unity/Assets/StreamingAssets/
+*.ipa
+*.zip
+*.exe
+*.msi
