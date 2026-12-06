@@ -1,0 +1,211 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Boot.unity
+    guid: 97c41bb3f9a5a9e428b4c96d0fda6ecf
+  - enabled: 1
+    path: Assets/Scenes/01_Sushi/s_sushi_1_1.unity
+    guid: bc7d51826931bad41827be5320a691c9
+  - enabled: 1
+    path: Assets/Scenes/01_Sushi/s_sushi_1_2.unity
+    guid: b1f88edd566cbbe44998fe3908833c8d
+  - enabled: 1
+    path: Assets/Scenes/01_Sushi/s_sushi_1_3.unity
+    guid: f308875ebbd837d4fa54f34dba84017a
+  - enabled: 1
+    path: Assets/Scenes/01_Sushi/s_sushi_1_4.unity
+    guid: 93a15fac994ece9458ed17663fc9c69f
+  - enabled: 1
+    path: Assets/Scenes/01_Sushi/s_sushi_4_1.unity
+    guid: 6628293746955ee459008f128ca7a4aa
+  - enabled: 1
+    path: Assets/Scenes/01_Sushi/s_sushi_4_5.unity
+    guid: a7cbc4ae178f26941a7f6868cec0f788
+  - enabled: 1
+    path: Assets/Scenes/01_Sushi/s_sushi_5_1.unity
+    guid: bcdf629b05b2d7141a51c8f59efb1ae3
+  - enabled: 1
+    path: Assets/Scenes/01_Sushi/s_sushi_vs_01.unity
+    guid: 74a8e934e93c4994889d72aaa51e8aff
+  - enabled: 1
+    path: Assets/Scenes/02_Wizard/s_wizard_3_1.unity
+    guid: 684ce1f43ff08964e9f338b1b52327c2
+  - enabled: 1
+    path: Assets/Scenes/02_Wizard/s_wizard_3_2.unity
+    guid: a341fe8386a6a7e46b2fd7ae0299d0de
+  - enabled: 1
+    path: Assets/Scenes/02_Wizard/s_wizard_3_3.unity
+    guid: 50ac7da8caf897444bc05e3e9e4bc12c
+  - enabled: 1
+    path: Assets/Scenes/02_Wizard/s_wizard_5_5.unity
+    guid: b580af368645bdc48b60aac02db06990
+  - enabled: 1
+    path: Assets/Scenes/02_Wizard/s_wizard_school_3_4.unity
+    guid: 81eda88eb3172dd459bd3fffa467d320
+  - enabled: 1
+    path: Assets/Scenes/02_Wizard/s_wizard_vs.unity
+    guid: f14b34f24c0a1e44ba58c1fa6de0238c
+  - enabled: 1
+    path: Assets/Scenes/03_Balloon/s_balloon_1_5.unity
+    guid: 3a4893f321ca09b41ae27144b5b94156
+  - enabled: 1
+    path: Assets/Scenes/03_Balloon/s_balloon_2_2.unity
+    guid: 6e0419e6233ff9c4aa469e3e16c7beee
+  - enabled: 1
+    path: Assets/Scenes/03_Balloon/s_balloon_2_3.unity
+    guid: b7f3082afcceaff4ca2321932c0df08e
+  - enabled: 1
+    path: Assets/Scenes/03_Balloon/s_balloon_5_2.unity
+    guid: b714c2e70d032bb4ba28138d04366c94
+  - enabled: 1
+    path: Assets/Scenes/03_Balloon/s_balloon_6_4.unity
+    guid: df511e0faecf58046906221afc76d412
+  - enabled: 1
+    path: Assets/Scenes/03_Balloon/s_balloon_vs_01.unity
+    guid: ef8dfdfc7f663054988b6e0d8dda578b
+  - enabled: 1
+    path: Assets/Scenes/04_City/s_city_h1.unity
+    guid: 1af4a754047d9af4891c8763b3fc7149
+  - enabled: 1
+    path: Assets/Scenes/04_City/s_city_h2.unity
+    guid: 1e41256bbd07d514a83b8ca49568bf58
+  - enabled: 1
+    path: Assets/Scenes/04_City/s_city_h3.unity
+    guid: 13cc57df46ea5fe41b7f1e2910f5debd
+  - enabled: 1
+    path: Assets/Scenes/04_City/s_city_h4.unity
+    guid: 48b9da2e0d37fac409babd2fbbbc6914
+  - enabled: 1
+    path: Assets/Scenes/04_City/s_city_h5.unity
+    guid: 4548322750efd1f45a30ead471a781a8
+  - enabled: 1
+    path: Assets/Scenes/04_City/s_city_h6.unity
+    guid: f54a927f6ace47743a98d6b1a64af87e
+  - enabled: 1
+    path: Assets/Scenes/04_City/s_city_h7.unity
+    guid: 03c0e5930d24bb34cbdac67b815e248f
+  - enabled: 1
+    path: Assets/Scenes/04_City/s_city_h8.unity
+    guid: fdd166d6bda326e45bb8630de7455413
+  - enabled: 1
+    path: Assets/Scenes/05_Mine/s_mine_2_4.unity
+    guid: 28dabdad467ea5c449c591f876ef1e89
+  - enabled: 1
+    path: Assets/Scenes/05_Mine/s_mine_2_5.unity
+    guid: fdb9f00203adde84fa499f0d2d26c6cb
+  - enabled: 1
+    path: Assets/Scenes/05_Mine/s_mine_2_6.unity
+    guid: 53a032a5daa461945b6b9d5560b7c714
+  - enabled: 1
+    path: Assets/Scenes/05_Mine/s_mine_4_3.unity
+    guid: 588df24d04f9a4e4eba838ea780c91c4
+  - enabled: 1
+    path: Assets/Scenes/05_Mine/s_mine_4_6.unity
+    guid: b48f4efffa6dd0f4480131133ff63ae6
+  - enabled: 1
+    path: Assets/Scenes/05_Mine/s_mine_5_3.unity
+    guid: 841fc5cff39a57142851b3ac0933449f
+  - enabled: 1
+    path: Assets/Scenes/05_Mine/s_mine_vs.unity
+    guid: 69cbe5dfda36c9c4aa2b2575f42a9563
+  - enabled: 1
+    path: Assets/Scenes/06_Rapids/s_rapids_2_1.unity
+    guid: 53ff64a6abfa01542addd431e5cee878
+  - enabled: 1
+    path: Assets/Scenes/06_Rapids/s_rapids_3_5.unity
+    guid: 5ddc958c15bb04f4a8c77046451133ae
+  - enabled: 1
+    path: Assets/Scenes/06_Rapids/s_rapids_4_2A.unity
+    guid: 398a18037d785564e9539c0ae7817dce
+  - enabled: 1
+    path: Assets/Scenes/06_Rapids/s_rapids_vs.unity
+    guid: 7aa4becb7008a5d449deed04a92b74c0
+  - enabled: 1
+    path: Assets/Scenes/07_Space/s_space_2_vs.unity
+    guid: 8b3f6ed54a05cd34ca224459a53ee52b
+  - enabled: 1
+    path: Assets/Scenes/07_Space/s_space_6_2.unity
+    guid: 1023ade6b9488084fa56cf05626033f0
+  - enabled: 1
+    path: Assets/Scenes/07_Space/s_space_6_5_GTG.unity
+    guid: 16cab04f82bda314c8396579868e607b
+  - enabled: 1
+    path: Assets/Scenes/ControlTerminal/MovingPlatform2.unity
+    guid: 6b51edcd7571fc249b8e661cda305fbb
+  - enabled: 1
+    path: Assets/Scenes/ControlTerminal/MovingPlatform3.unity
+    guid: f482adcb22d294f4f96d2958fe5c5adc
+  - enabled: 1
+    path: Assets/Scenes/ControlTerminal/MovingPlatform4.unity
+    guid: 9d55cf5206df7ad488dde21b7b25fb2d
+  - enabled: 1
+    path: Assets/Scenes/ControlTerminal/MovingPlatform5.unity
+    guid: ec37c5f2c2285ea4eb44d741bc58eb49
+  - enabled: 1
+    path: Assets/Scenes/Credits.unity
+    guid: 794ad0121e4133040b08f8f268267084
+  - enabled: 1
+    path: Assets/Scenes/Dynamic_Stages/s_dynamic_Stage_01.unity
+    guid: c07f05d578e455c4e9d5b1489d37fcbd
+  - enabled: 1
+    path: Assets/Scenes/Dynamic_Stages/s_dynamic_stage_02.unity
+    guid: 46cdb9e2b086d4145a26dc14cb47bce7
+  - enabled: 1
+    path: Assets/Scenes/Dynamic_Stages/s_dynamic_stage_03.unity
+    guid: c235397892de12348ae304502887a1ff
+  - enabled: 1
+    path: Assets/Scenes/Dynamic_Stages/s_dynamic_stage_04.unity
+    guid: b12cc38ea4562944bb2227900b5acf91
+  - enabled: 1
+    path: Assets/Scenes/Dynamic_Stages/s_tutorial_01.unity
+    guid: 82b8494cbfdc1014f93ced0a4bcf7894
+  - enabled: 1
+    path: Assets/Scenes/Frontend/Frontend.unity
+    guid: bb78d98d5ea8ffd46b2f1627a834dc77
+  - enabled: 1
+    path: Assets/Scenes/identscreen/Ident.unity
+    guid: d8879aa97de1b634095e06ac1e85ae02
+  - enabled: 1
+    path: Assets/Scenes/InGameMenu.unity
+    guid: 453f057938cf1f84a9c4c059279599dd
+  - enabled: 1
+    path: Assets/Scenes/Loading.unity
+    guid: 4035db78e28d8834da827f1c5b44a0a0
+  - enabled: 1
+    path: Assets/Scenes/Lobbies.unity
+    guid: 4af95069c070c324490c2554f92dd191
+  - enabled: 1
+    path: Assets/Scenes/StartScreen.unity
+    guid: ddf4383bfb44e2a40a94a885f0a7418f
+  - enabled: 1
+    path: Assets/Scenes/StartScreen_Base.unity
+    guid: b8c4b9103431de248b273d06f87386c4
+  - enabled: 1
+    path: Assets/Scenes/ThroneRoomVisits/Throne_Room_01.unity
+    guid: 822184ded888c6c40ad3edbbedae069d
+  - enabled: 1
+    path: Assets/Scenes/ThroneRoomVisits/Throne_Room_02.unity
+    guid: 49697bf57fc630c4a93f3f61f0af6ca9
+  - enabled: 1
+    path: Assets/Scenes/ThroneRoomVisits/Throne_Room_03.unity
+    guid: 9be4d6797d9e3a84793968310a05de2f
+  - enabled: 1
+    path: Assets/Scenes/ThroneRoomVisits/Throne_Room_04.unity
+    guid: a065448779aa33d40b3b2f2ed6ababe9
+  - enabled: 1
+    path: Assets/Scenes/ThroneRoomVisits/Throne_Room_05.unity
+    guid: 36e8038bfb3cb314d8af79b5aaf2d1aa
+  - enabled: 1
+    path: Assets/Scenes/ThroneRoomVisits/Throne_Room_06.unity
+    guid: c1186cfff82b063428f5a0ad71ee8981
+  - enabled: 1
+    path: Assets/Scenes/ThroneRoomVisits/Throne_Room_07.unity
+    guid: 74f85e6b63099d8459e18377aa2bcd76
+  - enabled: 1
+    path: Assets/Scenes/WorldMap.unity
+    guid: 1d0659a185fbdf444a467f24355d698a

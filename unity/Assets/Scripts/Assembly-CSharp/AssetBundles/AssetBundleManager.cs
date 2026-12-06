@@ -78,6 +78,8 @@ namespace AssetBundles
 			}
 		}
 
+		public static bool UseDirectSceneLoading = true;
+
 		public static AssetBundleManifest AssetBundleManifestObject
 		{
 			get
@@ -180,7 +182,10 @@ namespace AssetBundles
 				m_Instance = null;
 			}
 			m_Instance = gameObject.GetComponent<AssetBundleManager>();
-			LoadAssetBundle(manifestAssetBundleName, true, true);
+			if (!UseDirectSceneLoading)
+			{
+				LoadAssetBundle(manifestAssetBundleName, true, true);
+			}
 			AssetBundleLoadManifestOperation assetBundleLoadManifestOperation = new AssetBundleLoadManifestOperation(manifestAssetBundleName, "AssetBundleManifest", typeof(AssetBundleManifest));
 			m_InProgressOperations.Add(assetBundleLoadManifestOperation);
 			return assetBundleLoadManifestOperation;
@@ -355,21 +360,32 @@ namespace AssetBundles
 			Log(LogType.Info, "Loading " + levelName + " from " + assetBundleName + " bundle");
 			assetBundleName = assetBundleName.ToLowerInvariant();
 			AssetBundleLoadLevelOperationBase assetBundleLoadLevelOperationBase = null;
-			assetBundleName = RemapVariantName(assetBundleName);
-			LoadAssetBundle(assetBundleName, true);
+			if (!UseDirectSceneLoading)
+			{
+				assetBundleName = RemapVariantName(assetBundleName);
+				LoadAssetBundle(assetBundleName, true);
+			}
 			assetBundleLoadLevelOperationBase = new AssetBundleLoadLevelOperation(assetBundleName, levelName, isAdditive);
 			m_InProgressOperations.Add(assetBundleLoadLevelOperationBase);
-			AssetBundleLoadLevelOperationBase assetBundleLoadLevelOperationBase2 = assetBundleLoadLevelOperationBase;
-			assetBundleLoadLevelOperationBase2.OperationComplete = (AssetBundleLoadOperation.OperationCompleteDelegate)Delegate.Combine(assetBundleLoadLevelOperationBase2.OperationComplete, (AssetBundleLoadOperation.OperationCompleteDelegate)(() =>
+			if (!UseDirectSceneLoading)
 			{
-				UpdateLoadedSceneBundles();
-			}));
+				AssetBundleLoadLevelOperationBase assetBundleLoadLevelOperationBase2 = assetBundleLoadLevelOperationBase;
+				assetBundleLoadLevelOperationBase2.OperationComplete = (AssetBundleLoadOperation.OperationCompleteDelegate)Delegate.Combine(assetBundleLoadLevelOperationBase2.OperationComplete, (AssetBundleLoadOperation.OperationCompleteDelegate)(() =>
+				{
+					UpdateLoadedSceneBundles();
+				}));
+			}
 			return assetBundleLoadLevelOperationBase;
 		}
 
 		public static void LoadLevel(string assetBundleName, string levelName, bool isAdditive)
 		{
 			Log(LogType.Info, "Loading " + levelName + " from " + assetBundleName + " bundle");
+			if (UseDirectSceneLoading)
+			{
+				SceneManager.LoadScene(levelName, isAdditive ? LoadSceneMode.Additive : LoadSceneMode.Single);
+				return;
+			}
 			assetBundleName = assetBundleName.ToLowerInvariant();
 			assetBundleName = RemapVariantName(assetBundleName);
 			LoadAssetBundle(assetBundleName, false);
